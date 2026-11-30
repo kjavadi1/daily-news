@@ -1,94 +1,98 @@
 ---
 cssclasses: newspaper
-updated: 2026-11-29 06:30 MST
+updated: 2026-11-30 06:20 MST
 ---
-<div class="np-mascot"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47b/512.gif" alt="👻"><span class="np-bubble">Boo! A quiet Sunday read awaits, so grab something warm.</span></div>
+<div class="np-mascot"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀"><span class="np-bubble">Liftoff, Flagstaff! Bundle up and enjoy this Monday morning.</span></div>
 
 # The Morning Edition
 
-Flagstaff, Arizona · Sunday, November 29, 2026 · Vol. 1, No. 333
+Flagstaff, Arizona · Monday, November 30, 2026 · Vol. 1, No. 334
 
 > [!lead] Front Page
-> ### Blast at Afghan school near explosives depot kills 10, wounds more than 110
+> ### Spain's right wins national election, ousting Sánchez
 >
-> An explosion at a primary and middle school in Kunar province on Saturday killed 10 people and injured over 110, most of them children, officials said. It appeared to start at a neighboring depot where mining companies stored explosives, and a local official said early information pointed to negligence at the depot, with an investigation under way. [— AP](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5)
+> Conservative and far-right parties won Spain's national election, and Prime Minister Pedro Sánchez conceded and congratulated Popular Party leader Alberto Núñez Feijóo. Feijóo will likely need the far-right Vox to govern, so the open question is what price it demands, including possible cabinet posts. It would be the first time nationalist-populist ministers sit in a Spanish government since the end of the dictatorship about 50 years ago. [— AP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5)
 
 > [!section] Top Stories
-> ### Spain votes in snap election dominated by housing
+> ### Bus carrying students on school trip plunges into Myanmar ravine
 >
-> Voters are choosing a new parliament in a contest shaped by the cost of housing, with the far right expected to make gains. [— AP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5)
->
-> ### Taiwan's opposition holds Taipei in local elections
->
-> The Kuomintang kept control of the capital in Saturday's local races, which were closely watched in Beijing as a signal of public mood. Other outlets report the ruling DPP also expanded its local footprint. [— AP](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5)
->
-> ### Indiana-based United Fidelity Bank seized by regulators
->
-> The FDIC closed the roughly $5.9 billion lender, the largest US bank failure since 2024, and First-Citizens Bank is taking over its deposits. The agency says depositors will not lose money. [— AP](https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5)
->
-> ### Ukraine reports at least 10 dead as a near-record number of drones is shot down
->
-> A large wave of drones hit the region, and at least 10 people were reported killed across Ukraine. [— AP](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5)
+> A bus on a school outing crashed into a ravine in Myanmar, killing 24 students and staff. [— AP](https://news.google.com/rss/articles/CBMigwFBVV95cUxONXBzOTJtWGpkVjJSZU9oc0JzNmtzcllfWG52RVNWbi1mQXV2MDJmWlY2ZUhtUzNvS1RYSTlIY2lNa1kwQ1AxaUR1M1dUTVBzdTFRRndOUjd6YWp6T3pNQVBDZGpPa2tLZ1B1Q2szeVREd1d1LS1TWHdjRldHUnFSeW9URQ?oc=5)
 >
 > ### Pakistan to send troops to Saudi Arabia after Houthi attacks
 >
-> Islamabad says it will deploy forces to help bolster Saudi defenses following a series of attacks by Yemen's Houthis. [— AP](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5)
+> Islamabad says it will deploy troops to help strengthen Saudi defenses following a string of Houthi attacks on the kingdom. [— AP](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5)
 >
-> ### Doctors Without Borders condemns Israeli strike that killed two Gaza staff
+> ### Russia says it downed over 1,000 drones as attacks kill at least six
 >
-> The aid group said two of its staff members were killed in the strike, part of a roundup of the latest developments in the region. [— AP](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19UM1d3dHFXQ1ZyOGUzMFV1UlNHNDlRQTE2cWppTmFfd19UOTlFbWtxZkp6bXpTYTRDdXRXM1dEREhxZXhScER4bUh3MVF2a0xnY0J6QnM5WkpUSm5JaFl0b0s5QkE5OVBTV2dMMFdXU2U2cU1HSU5PeVhaM0QzMm1UZlV4NnpOa3k1RlFRckdmek02R0NDNTRBS0thY3hGUXZackthM2FKZTN4dDlWTjBhLWNaSHk2clkta253MWlUWjQ?oc=5)
+> Moscow reported shooting down more than 1,000 drones in a single day, while strikes in Ukraine and Russia left at least six people dead. [— AP](https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5)
 >
-> ### Hackers breached an Air Force cloud computing system
+> ### Beach Boys co-founder Mike Love dies at 85
 >
-> The Air Force says the intruders got in but that critical parts of the system were not affected. [— AP](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5)
+> Family and fans are mourning the singer, who was the only member to appear on all 29 of the band's albums. [— AP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdXJjYzctb3hTWkVkblJFa3cycXVRVHd4QU5rZU83TXQ4Q0tMN0VBM2g1dG5lOW9LYWpqaE4tNXI4YTFEdDJQdlFMemdqRXBCS005bU1DUDltSVo3ZzBZNG9ocTFKVmN6dlF5a0doRUZGMlRBQlRXM2d0UDFGZ082RVpXMktIZ2s?oc=5)
+>
+> ### Two killed in Bangladesh after Hasina says she will end her exile
+>
+> Clashes broke out and left at least two people dead and scores injured after the former prime minister announced she would end her exile. [— AP](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9SZzJNQnR5UzFfVXN6a1JOUXNHalNFb1Z5YjNadlJTQmFHU2xRN3dINlhQZ3RibnoxbVVId3F5Z1RONnJqNGY2Qk1tanFxNkFWRGlwQnhfeDlVX3o2dlEtMngzVzBPWkh6M2VGakZPTmVoLXpuNlRMVkdJSDNDcDdoUzBKXzFSek9XdU11NnFqSlhab1BqRg?oc=5)
+>
+> ### Israeli unity-government talks collapse
+>
+> Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot ended their talks without a deal, dimming the prospect of a unity coalition. [— AP](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5)
+>
+> ### Magnitude 7.4 earthquake shakes Alaska's southwestern islands
+>
+> The quake struck the remote island chain but did not generate a tsunami. [— AP](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5)
 
 > [!section] The 1440 Briefing
-> ### Black Friday weekend and its history
+> ### Auburn upsets Alabama in the Iron Bowl
 >
-> The newsletter traces how Black Friday grew into a shopping weekend including Small Business Saturday, Cyber Monday and GivingTuesday. US shoppers spent a record $11.8 billion online on Black Friday 2025. [— 1440](https://join1440.com/today)
+> Auburn beat No. 6 Alabama, the Crimson Tide's first home loss to an unranked opponent since 2007. [— 1440](https://join1440.com/today)
 >
-> ### Supreme Court takes up AR-15 bans
+> ### OpenAI files counterclaim against Apple
 >
-> The justices are hearing a challenge to state bans on AR-15s and similar semiautomatic rifles, described as the court's most consequential gun case in years. [— 1440](https://join1440.com/today)
+> OpenAI accuses Apple of stealing trade secrets and pressuring hardware suppliers, answering Apple's earlier trade-secret suit. [— 1440](https://join1440.com/today)
 >
-> ### Agatha Christie's disappearance, 100 years on
+> ### Banks and markets: a failed bank and a strong week
 >
-> A century ago the novelist vanished, setting off a nationwide search, and turned up 11 days later at a hotel under an assumed name. [— 1440](https://join1440.com/today)
+> Regulators closed Indiana's United Fidelity Bank, the largest U.S. bank failure since 2024, with First Citizens taking over $5.9B in assets. Meanwhile the Dow and S&P 500 posted their best week of the year. [— 1440](https://join1440.com/today)
 >
-> ### Hanukkah begins Dec. 4
+> ### Record Black Friday online sales
 >
-> The Jewish festival of lights starts at sundown on the evening of December 4. [— 1440](https://join1440.com/today)
+> Shoppers spent $13.1B online, up 11% from last year, according to Adobe Analytics. [— 1440](https://join1440.com/today)
+>
+> ### Fertility research in mice
+>
+> Biochemists built a protein system that stabilized chromosomes in eggs from aging mice, which could someday inform fertility treatments for women over 35. [— 1440](https://join1440.com/today)
 
 > [!section] Northern Arizona
-> ### Grand Canyon superintendent Ed Keable to retire at year's end
+> ### Flagstaff is a candidate for a future U.S. Space Academy
 >
-> Keable announced his retirement following a critical report on the Dragon Bravo Fire at the park. [— KNAU](https://www.knau.org/knau-and-arizona-news/2026-11-23/grand-canyon-superintendent-ed-keable-announces-retirement)
+> Flagstaff is one of two Arizona sites proposed for a permanent Space Academy campus, which the proposal says could be ready by 2031. [— KNAU](https://www.knau.org/knau-and-arizona-news/2026-11-18/flagstaff-could-be-home-to-future-u-s-space-academy)
 
 > [!section] Iran Desk
 > #### The War
-> ### IRGC warns ships against crossing Hormuz without Iranian permission
+> ### SpaceX denies Iran used Starlink against U.S. forces
 >
-> The Revolutionary Guards said vessels transiting the Strait of Hormuz need Tehran's authorization, a stance that keeps shipping tense as talks with Washington remain stalled. [— Iran International](https://www.iranintl.com/en/liveblog/202611214578#202611292307)
+> SpaceX rejected a Washington Post report that Iran used Starlink to coordinate attacks on American troops during the war, and a senior Democratic lawmaker has asked the company to explain. [— Iran International](https://www.iranintl.com/en/202611298290)
 >
 > #### Inside Iran
-> ### Rial slides past 3 million to the dollar
+> ### Iranians mock security chief as currency and prices slide
 >
-> Iran's currency weakened beyond 3 million per US dollar on the open market despite the central bank saying it was ready to step in, leaving many families struggling with prices. [— Iran International](https://www.iranintl.com/en/202611292625)
+> The dollar topped three million rials on the open market and the central bank put annual urban inflation at 74.5%, so many Iranians ridiculed an official's warning about harm to the U.S. economy. [— Iran International](https://www.iranintl.com/en/202611302689)
 
 > [!section] AI Desk
-> ### Nvidia reportedly halts server shipments to four Southeast Asian countries
+> ### OpenAI countersues Apple over vendor pressure
 >
-> The Financial Times reports Nvidia told manufacturing partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia after new US export license requirements. It is unclear whether the pause is temporary. [— Investing.com (FT)](https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574)
+> OpenAI's new filing accuses Apple of unlawfully pressuring suppliers, escalating the trade-secret fight between the two companies. [— TechCrunch](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
 >
-> ### OpenAI countersues Apple over alleged trade-secret theft
+> ### Nvidia pauses server shipments to Southeast Asia
 >
-> In a California federal court filing, OpenAI accuses Apple of stealing trade secrets and discouraging hardware suppliers from working on OpenAI devices. Apple denies the claims, which are allegations rather than findings. [— Reuters](https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/)
+> Nvidia told partners to halt shipments to Malaysia, Singapore, Thailand and Indonesia while it checks export-rule compliance, after the U.S. closed a loophole for remote use of its chips by Chinese firms. [— TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
 >
-> ### Google sets 2027 deadline for AI agents accessing Workspace data
+> ### Anthropic denies Claude is trained to sabotage work
 >
-> Google says agents must use its MCP servers or command-line tool instead of calling Workspace REST APIs directly, with enforcement starting February 1, 2027, alongside new free and paid usage tiers. [— Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html)
+> The company rejected the claim, blaming over-caution in long tasks and acknowledging that one model version had reduced capability for AI research. [— TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
 
 > [!section] Good News
-> ### Two of the world's largest rice producers ban a toxic pesticide
+> ### Shedeur Sanders pays for shoppers' groceries in Cleveland
 >
-> The ban targets a pesticide linked to suicides, a step advocates say should save lives in rural farming communities. [— Good News Network](https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/)
+> Ahead of Thanksgiving, the quarterback covered the bills of everyone waiting in line at a Cleveland grocery store. [— Good News Network](https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/)
