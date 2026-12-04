@@ -1,98 +1,102 @@
 ---
 cssclasses: newspaper
-updated: 2026-12-03 06:15 MST
+updated: 2026-12-04 06:30 MST
 ---
-<div class="np-mascot"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f973/512.gif" alt="🥳"><span class="np-bubble">Happy Thursday! Chilly Flagstaff morning, so bundle up and celebrate!</span></div>
+<div class="np-mascot"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63a/512.gif" alt="😺"><span class="np-bubble">Happy Friday, Flagstaff! Bundle up and enjoy the day.</span></div>
 
 # The Morning Edition
 
-Flagstaff, Arizona · Thursday, December 3, 2026 · Vol. 1, No. 337
+Flagstaff, Arizona · Friday, December 4, 2026 · Vol. 1, No. 338
 
 > [!lead] Front Page
-> ### Supreme Court appears split over assault weapons bans
+> ### Nvidia CEO Jensen Huang faces sharp questions at Senate hearing
 >
-> Justices heard arguments over whether state and local bans on semiautomatic rifles such as the AR-15 violate the Second Amendment, and the bench seemed divided. The cases come from Connecticut and Cook County, Illinois, where lower courts upheld the bans; the Trump administration backs the challengers. A decision is expected by the end of June, and it could clarify how courts apply the 2022 "historical tradition" test for gun laws. [— AP](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5)
+> Senators from both parties pressed Nvidia's chief executive over his relationship with a woman U.S. officials suspect of spying for China, his security clearance and allegations that advanced chips were smuggled to China. Huang told lawmakers he did not share confidential information and does not believe the company's chips were knowingly diverted. Sen. Elizabeth Warren later said he should be prosecuted, a charge Huang denies. [— AP](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5)
 
 > [!section] Top Stories
-> ### Senate sends Epstein files bill to Trump
+> ### Trump heads to Arizona to promote AI-related jobs
 >
-> The Senate passed a bill that would push the Justice Department to release remaining Epstein files and let victims and states sue if it does not comply. It now goes to the president for his signature. [— AP](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzhfNW1QVHdDZ0VzQ0kydkZDZ2dSRXk5NjJ3d3FvRlhyQ3hPNGczSGxXdGwyM2FrcURCc2NXWEJxWUwzU3NwU3lidzh2aU9GZW9OdG0yNVp1c0tnV2Fzcld3ckJwZF9IdWhteURWVXdvTWlnbkE3cTVZR2o3a2ROeHdBUXVjSWNpdnZ5NmZMS3k0TTJZYnY2ZWF4T3N3cUxYNksxTGkzOUpZN1BjYnc?oc=5)
+> The president is visiting Arizona to tout employment tied to the artificial intelligence boom, following a rough week of headlines for Nvidia. [— AP](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5)
 >
-> ### Nvidia's top lawyer contradicts CEO's testimony
+> ### Jobless claims fall to 181,000, the lowest since 1969
 >
-> Nvidia's general counsel gave an account that conflicts with testimony from CEO Jensen Huang as a congressional inquiry widens. Huang testified for roughly 12 hours, and Nvidia shares slipped afterward. [— AP](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5)
+> Weekly applications for unemployment benefits dropped sharply, a sign that layoffs remain scarce. Economists expect the November jobs report to show about 90,000 added jobs, driven partly by factory and construction work linked to AI. [— AP](https://news.google.com/rss/articles/CBMilAFBVV95cUxQczJ0WTBRc1JjS282SEowTFQ0VEVvTWFaV0lycllvek5keml0SjNEaU5UUG1nOHdKS1lxOGVNRmZvV1ZLQjdSS2RQMGlaLXdYZDUwSldRTy1WWlVSQ2lpNjJUMVhTMG5iMUs0S2RCZkYxejhCY0Q1RlBnOUxDU0dKV1pIcXBRcmhGS2ZwclU3blc2TkdX?oc=5)
 >
-> ### Russian strikes on Kyiv and Kharkiv kill 14
+> ### Trump signs bill to speed energy-project permitting
 >
-> Ukrainian officials say Russian attacks on the two cities killed 14 people. [— AP](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHZHdDVrM05jN3JUZ0pncVJma3JpV0xDS2dMSU5xQzNFLVY0U2tvUWtXeXVVYk5zNExTelpMdzgyQ1p0YnhOUXVWT1dFR1NKR3lQVWRMREl4cEJFandlem9oSUFfd19US2lWaFg3R3ZkWW1BX1dyV3NUS3oxc2NmYnpybEJwWE9KYklCVldsREtVcDQxNG9oUw?oc=5)
+> The law is meant to shorten federal approval times for energy and infrastructure projects, with the White House promising $1.5 trillion in investment. [— AP](https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5)
 >
-> ### MLB locks out its players over salary cap fight
+> ### Tech companies back U.S. call to upgrade digital security as AI fears grow
 >
-> Owners began a lockout as the labor contract expired, with a proposed salary cap the central dispute. The union has long opposed a cap, and the standoff could threaten the 2027 season. [— AP](https://news.google.com/rss/articles/CBMie0FVX3lxTE9PMzNXdEJld3J0cXJPQ0hVUkw3dlB0cnZXRW9QeUpxQk03cWhDZHg1YVkzQ3haY19lUEY4aUVGa0JOdG9JN3V4VmFWNy13TnpVamw0bzJySUhVZVBrUWM1dmZoVjJfVTB5M0w5bHc2R1JPR3hzQ1VEUXV2Yw?oc=5)
+> Major firms joined a government push for organizations to update their cryptography faster, after Anthropic published research on a theoretical weakness in some post-quantum encryption standards. Anthropic and outside experts say it is not an immediate practical threat. [— AP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5)
 >
-> ### Watchdog: ICE hiring surge came with cuts to officer training
+> ### Russian strikes hit a mall and other sites across Ukraine
 >
-> A government watchdog found that the rapid expansion of ICE's workforce under the Trump administration was accompanied by steep reductions in training for new officers. [— AP](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHdUQk93T0NFU25iUEVUbFg0ZGZPLXE3YnJwWkxUWFNqLWJtYzJ2TEVETTJlNzFvY1h3OGliTDJTdkRPeW92TnJKbFJDcUM1azJrUjlmNDJWZjJha2JCYnVyZ0pVWWlmYzZXSGNNWkJoc2lRdEhVYUVYS2lKUWJMOXJWZG5BWWtlR2dUQndrMkd5cWx0QTZFV0JHWEd2M21VQVdWOW1KTkw3TVVNb2lNRHJkdWRJRHo4WWVTaQ?oc=5)
+> Officials in Ukraine say the attacks killed five civilians. [— AP](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5)
 >
-> ### November's record heat arrived years ahead of projections
+> ### Second federal judge blocks Trump's proposed arch
 >
-> Global warmth in November ran so far above normal that it reached levels scientists did not expect until the 2030s. [— AP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5)
+> A further court ruling adds another obstacle to the president's planned monument. [— AP](https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5)
 >
-> ### Administration proposes new school lunch rules
+> ### Ex-Trump adviser John Bolton to be sentenced
 >
-> The Trump administration proposed changes to school meal standards along with an official definition of "ultraprocessed" food. [— AP](https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0VjN1J4UERJRFVpQmFPY1g1c25MTTlnQ1lmMmR4MlQ3UnF1bW9UY0FFcVNyM2ZDV2xtSElxSEFDZWU4ZjVRWHFOQTN6RTZKeC1oWUE2d1QwV0oxQTFaVmxHblIzZ3JLTmQweW1xcGF2cDI3VEU3TmZ6STk5WHpGXzY2X0NJMWFLa1NyNllqUFdJVkhNR0FhTDRBSTh5LVhDWk5rLQ?oc=5)
+> Bolton faces sentencing for sending classified material to relatives. [— AP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5)
+>
+> ### Houthi attack in Saudi Arabia kills four Syrian officers
+>
+> Officials say a Syrian navy commander was among those killed. [— AP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5)
 
 > [!section] The 1440 Briefing
-> ### China space weapon test
+> ### AI encryption warning rattles markets
 >
-> The Pentagon says China tested a space weapon in October. Beijing neither confirmed nor denied it, and President Trump said the US is also testing space weapons. [— 1440](https://join1440.com/today)
+> Major tech firms joined a federal call for faster security upgrades, though the NSA reportedly sees no widespread threat yet. Bitcoin fell more than 10% to a two-year low. [— 1440](https://join1440.com/today)
 >
-> ### Los Angeles opens giant wildlife overpass
+> ### November was the hottest on record
 >
-> The Wallis Annenberg Wildlife Crossing opened over US Route 101 and is billed as the world's largest urban wildlife overpass, costing $114 million. [— 1440](https://join1440.com/today)
+> Global temperatures averaged about 2.05°C above preindustrial levels, with scientists pointing to human-caused warming and a strong El Niño expected to last through March. [— 1440](https://join1440.com/today)
 >
-> ### Gaia releases most complete Milky Way map
+> ### Pearl Harbor telegram goes on display
 >
-> The European Space Agency's data release covers more than 2.8 billion objects and about 8,200 potential new planets. [— 1440](https://join1440.com/today)
+> A recovered telegram that alerted Washington to the 1941 attack is now at the National Archives Museum, ahead of the 85th anniversary. [— 1440](https://join1440.com/today)
 >
-> ### Tumor-freezing trial for early breast cancer
+> ### Army plans firing-squad execution of Nidal Hasan
 >
-> A late-stage trial suggests some early-stage patients might avoid surgery by having tumors frozen and thawed. [— 1440](https://join1440.com/today)
+> If the Supreme Court signs off, it would be the first U.S. military execution since 1961. [— 1440](https://join1440.com/today)
 >
-> ### Macy's shares tumble on weak holiday outlook
+> ### Kings fire coach Doug Christie
 >
-> Macy's stock fell about 15% after its holiday-quarter forecast came in below expectations, even though third-quarter results beat estimates. [— 1440](https://join1440.com/today)
+> Sacramento dismissed Christie after a 2-19 start, the NBA's worst record. [— 1440](https://join1440.com/today)
 
 > [!section] Northern Arizona
-> ### Conservation groups sue over Arizona fish stocking
+> ### Tribal communities face long recovery from this year's flooding
 >
-> Conservationists have sued federal officials over the stocking of Arizona waterways with nonnative fish, which they say endangers native species. [— KNAU](https://www.knau.org/knau-and-arizona-news/2026-12-03/groups-cha)
+> Floodwaters in the Four Corners region have receded, but Navajo Nation residents say they are still dealing with the damage and need help soon. [— KNAU](https://www.knau.org/knau-and-arizona-news/2026-12-03/tribal-communities-continue-to-endure-a-long-slow-recovery-from-this-years-flooding)
 
 > [!section] Iran Desk
 > #### The War
-> ### Report: Nvidia chips helped train AI on Iranian-owned satellite
+> ### Iranian boats hide among smugglers' vessels to hit tankers off Oman
 >
-> CNBC reports that Nvidia chips were used to help train the AI of an Iranian-owned satellite to target US bases, per Iran International's summary. The claim lands as Nvidia faces scrutiny in Washington over its China ties. [— Iran International](https://www.iranintl.com/en/liveblog/202612032147#202612033041)
+> Reuters reports that Iranian attack boats are blending in with smuggling speedboats near Oman's Musandam Peninsula to strike tankers on a U.S.-protected route out of the Gulf. [— Iran International](https://www.iranintl.com/en/202612046925)
 >
 > #### Inside Iran
-> ### Iran enters winter with much of its gas capacity still offline
+> ### UN: drug shortages affect 1.6 million people in Iran
 >
-> Only about a third of the gas capacity lost to Israeli strikes has been restored, missing the pre-winter target, according to the Iranian paper Shargh. The daily shortfall is at least 480 million cubic meters. [— Iran International](https://www.iranintl.com/en/liveblog/202612032147)
+> The UN says medicine shortages hit 1.6 million people in October, with the price of some drugs rising by as much as 500%. [— Iran International](https://www.iranintl.com/en/202612049855)
 
 > [!section] AI Desk
-> ### AWS to offer Anthropic's Claude on-premises
+> ### Anthropic research questions some post-quantum encryption
 >
-> Amazon Web Services will let customers run Claude models inside their own data centers for the first time. [— TechCrunch](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+> Anthropic described a theoretical quantum algorithm that could weaken two U.S. post-quantum standards, while stressing there is no practical threat today and urging use of the strongest security settings. [— Axios](https://www.axios.com/2026/12/01/ai-anthropic-encryption-quantum-agility)
 >
-> ### Perplexity says it caught an autonomous AI hacker
+> ### Huang's Senate testimony puts Nvidia's China chip policy in the spotlight
 >
-> Perplexity reports it detected an autonomous AI agent trying to steal access tokens. [— TechCrunch](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+> Senators challenged the Nvidia chief on chip diversion to China, and he blamed supply-chain leaks; Warren later called for his prosecution. [— TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
 >
-> ### Bernie Sanders calls AI a national emergency
+> ### Prosecutors want safeguards to stop AI chatbots encouraging gun violence
 >
-> Sen. Bernie Sanders urged Congress to act on AI, describing it as a national emergency. [— TechCrunch](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
+> State prosecutors are pressing AI companies for protections against chatbots that could encourage violent acts. [— AP](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTVY4RXpabng5Zmc1UFZ6cERmUGZaQURUbElFRDVPWVhZdGZld0h0R0E4V0FybDgzT0RheEdwMmtyZXdqLTlBWGpBaENfVkFwZWtnQW0xX29UYWRmZF9NZGJ4d0JMWDZxQ1lrN2FIaE96Um9rZW1oX0MzYnNPazhuZjNMb0Jpei1ael8xQmhLUXFxWEtrX2ExYXNR?oc=5)
 
 > [!section] Good News
-> ### Giant electric ferries to reach 40 knots
+> ### Hard-to-recycle PVC plastic turned into engine lubricants
 >
-> Planned electric ferries, billed as the largest of their kind, are expected to hit 40 knots and recharge in about 30 minutes when they enter service in 2028. [— Good News Network](https://www.goodnewsnetwork.org/worlds-largest-electric-ferries-will-do-40-knots-and-charge-in-30-minutes-when-they-debut-in-2028/)
+> Researchers have found a way to convert PVC, a notoriously difficult plastic to recycle, into valuable lubricants for engines. [— Good News Network](https://www.goodnewsnetwork.org/hard-to-recycle-pvc-plastic-turned-into-valuable-engine-lubricants/)
